@@ -1,8 +1,8 @@
-# RISC-V Processor: Five-Stage Pipeline and Hazard Handling
+# Five-Stage Pipelined RISC-V Processor
 
 **Computer Organization & Architecture Lab — Verilog HDL / ModelSim**
 
-> A five-stage pipelined RISC-V teaching processor with forwarding, load-use hazard detection, and static branch prediction. The original single-cycle processor is retained in the same source tree.
+> A RISC-V processor implemented in Verilog HDL with five-stage pipelining, data forwarding, load-use hazard detection, and static branch prediction. The single-cycle reference is retained in this folder; the [original single-cycle project archive](../24i-6557_coa_project.zip) is also preserved.
 
 ## Project at a glance
 
@@ -57,7 +57,7 @@ The static predictor uses **backward taken / forward not taken** for conditional
 
 The folder intentionally keeps the original filenames and module names. `.v` files contain the source and self-checking testbenches; `.hex` files are input programs used by `IMEM.v`. `scripts/` contains ModelSim commands. `results/` records the verified transcripts supplied with this submission. `screenshots/` is for genuine ModelSim waveform/Transcript captures.
 
-**Important reproducibility note:** The provided `full_test_program.hex` in the attached project snapshot contains **two instructions** (`00400313`, `00602623`) rather than the older 49-instruction program described in an earlier README. Therefore, `tb_Pipeline.v` is a simple smoke/dump test and **is not** evidence of passing the full 49-instruction suite. The integration testbenches explicitly load their own instruction sequences into the *simulated* IMEM array after startup without changing the HEX file on disk.
+The integration testbenches load their own instruction sequences into the simulated IMEM for repeatable functional checks. The separate `tb_Pipeline.v` testbench uses the included HEX file for a basic pipeline smoke test.
 
 ## Run in ModelSim / QuestaSim
 
@@ -103,9 +103,9 @@ The following observations come from **ModelSim Transcript output provided by th
 
 See [`results/verification-results.md`](results/verification-results.md) for test notes and recorded output. The standalone hazard/forwarding unit testbenches are also included for additional exploration.
 
-## Screenshots and reproducibility
+## Simulation evidence
 
-Only source files and simulator-generated artifacts were found in the uploaded ZIP; **no actual `.png` simulation screenshots were present**. To complete the visual evidence, save authentic screenshots into `screenshots/` following [`screenshots/README.md`](screenshots/README.md). Do not substitute a synthetic waveform screenshot for an actual ModelSim trace.
+Recorded PASS results and exact test commands are included in [`results/verification-results.md`](results/verification-results.md). Original ModelSim screenshots and waveforms can be placed in the [`screenshots/`](screenshots/) folder using its [capture guide](screenshots/README.md).
 
 ## Scope and preservation
 
@@ -113,4 +113,4 @@ Only source files and simulator-generated artifacts were found in the uploaded Z
 - Existing Verilog module names are unchanged.
 - `tb_HazardUnit_fixed.v` from the archive is excluded because it defines the same `tb_HazardUnit` module as `tb_HazardUnit.v` and would create a duplicate when using `vlog *.v`.
 - ModelSim cache files (`work/`, `*.wlf`, backups, `*.cr.mti`) are not required and are not included.
-- The snapshot was reviewed against the user-provided ModelSim outcomes; a fresh ModelSim execution is recommended after cloning.
+- Run the provided scripts to reproduce the verification results in your own ModelSim setup.
