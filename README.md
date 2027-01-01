@@ -1,3 +1,5 @@
+> **COAL Bonus Project — Final Verilog Source & Verification:** [Open `COAL-Final-Version`](COAL-Final-Version/README.md). This folder contains the updated five-stage CPU, forwarding, load-use hazard detection, static branch prediction, testbenches, ModelSim scripts and recorded test outcomes. The material further down this page describes earlier milestones; the final project's current two-instruction `full_test_program.hex` differs from the earlier 49-instruction reference.
+
 # Computer-Architecture
 Contains Computer architecture Labs and the tasks done
 # RISC-V Processor in Verilog
