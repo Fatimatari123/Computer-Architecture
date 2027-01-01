@@ -1,6 +1,6 @@
 # Original RISC-V Single-Cycle Processor
 
-This guide documents the original single-cycle RISC-V CPU submission preserved in **[`24i-6557_coa_project.zip`](24i-6557_coa_project.zip)**. This archive remains separate from the later five-stage pipelined implementation.
+This guide documents the original single-cycle RISC-V CPU submission preserved in **[`24i-6557_coa_project.zip`](24i-6557_coa_project.zip)**. 
 
 ## Architecture
 
