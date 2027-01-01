@@ -2,7 +2,6 @@
 
 **Computer Organization & Architecture Lab — Verilog HDL / ModelSim**
 
-> A RISC-V processor implemented in Verilog HDL with five-stage pipelining, data forwarding, load-use hazard detection, and static branch prediction. The single-cycle reference is retained in this folder; the [original single-cycle project archive](../24i-6557_coa_project.zip) is also preserved.
 
 ## Project at a glance
 
